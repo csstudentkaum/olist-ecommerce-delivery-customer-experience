@@ -1,78 +1,111 @@
 # E-Commerce Delivery & Customer Experience Analysis
 
-An end-to-end e-commerce analytics project using the **Olist Brazilian E-Commerce Public Dataset** to evaluate delivery performance, investigate customer satisfaction, and uncover operational and product-related insights through Python, SQL, and Power BI.
+An end-to-end data analytics project exploring e-commerce delivery performance, customer satisfaction, and product trends using the **Olist Brazilian E-Commerce Public Dataset**.
+
+The project combines Python, SQL, and Power BI to transform raw e-commerce data into meaningful insights and interactive business intelligence dashboards.
+
+---
 
 ## Project Overview
 
-This project analyzes e-commerce order data to understand delivery efficiency and its relationship with customer experience. It combines data processing, SQL-based analysis, and interactive Power BI dashboards to transform raw data into meaningful business insights.
+The objective of this project is to evaluate e-commerce operational performance, investigate delivery delays, and understand how delivery experiences relate to customer satisfaction.
 
 The analysis focuses on:
-- Evaluating overall delivery performance and identifying late deliveries.
-- Investigating the relationship between delivery experience and customer satisfaction.
-- Identifying regional differences in delivery performance.
-- Analyzing product category trends and customer reviews.
-- Communicating findings through interactive dashboards and data storytelling.
+- Measuring delivery performance and identifying late deliveries.
+- Evaluating the relationship between delivery timeliness and customer review scores.
+- Exploring regional and product-category performance.
+- Presenting key findings through an interactive Power BI dashboard.
 
 ## Key Findings
 
-The analysis covered **96,470 orders** with valid delivery records and identified the following findings:
-
 | Metric | Result |
 |---|---:|
-| Total Analyzed Orders | 96,470 |
-| On-Time Orders | 88,644 |
-| Late Orders | 7,826 |
+| Orders Analyzed | 96,470 |
 | On-Time Delivery Rate | 91.89% |
 | Late Delivery Rate | 8.11% |
+| Late Orders | 7,826 |
 | Average Delay (Late Orders) | 9.55 days |
 
-### Customer Satisfaction
+### Delivery Performance & Customer Satisfaction
 
-A notable difference was observed in average customer review scores:
+A comparison of customer review scores revealed a notable difference between on-time and late deliveries.
 
-- On-time deliveries: **4.29 / 5**
-- Late deliveries: **2.57 / 5**
+| Delivery Status | Average Review Score |
+|---|---:|
+| On-Time / Early | 4.29 / 5 |
+| Late | 2.57 / 5 |
 
-This indicates an association between late delivery experiences and lower customer satisfaction.
+Late deliveries were associated with substantially lower customer review scores, highlighting the importance of delivery reliability in the overall customer experience.
 
 ### Additional Insights
 
-- Alagoas (AL) recorded the highest state-level late-delivery rate at **23.93%**.
-- São Paulo (SP) had the highest number of late orders, with **2,387 orders**.
-- The Audio product category recorded the highest late-delivery rate at **12.93%**.
-- April 2018 recorded a late-delivery rate of **18.62%**.
+- **Regional Performance:** Alagoas (AL) recorded the highest state-level late-delivery rate at 23.93%.
+- **Late Order Volume:** São Paulo (SP) had the highest number of late orders, with 2,387.
+- **Product Categories:** Audio recorded the highest late-delivery rate at 12.93%.
+- **Customer Reviews:** Office Furniture had the lowest average category review score at 3.49.
+- **Monthly Trends:** April 2018 recorded an 18.62% late-delivery rate.
+- **Payment Analysis:** Credit cards represented the largest payment type by payment value.
 
-## Dashboard
+---
 
-The interactive Power BI report consists of three pages:
+## Power BI Dashboard
+
+The project includes a **three-page interactive Power BI dashboard**, featuring **12 KPIs and 34 DAX measures**.
 
 ### 1. Executive Overview
-Provides a high-level overview of e-commerce operations, including order volume, delivery performance, order status, and payment distribution.
+Provides a high-level summary of e-commerce performance, including:
+- Total and delivered orders.
+- Late delivery orders.
+- On-time delivery rate.
+- Monthly order trends.
+- Order status distribution.
+- Payment method distribution.
 
 ### 2. Delivery Performance
-Examines delivery efficiency through delivery trends, delays, regional performance, and related operational metrics.
+Explores delivery efficiency through:
+- On-time and late delivery analysis.
+- Delivery delay distribution.
+- Regional delivery performance.
+- Monthly delivery trends.
+- Customer-state comparisons.
 
 ### 3. Customer Experience & Product Performance
-Explores customer review patterns, product category performance, and the relationship between delivery experience and customer satisfaction.
+Examines customer satisfaction and product trends through:
+- Average review scores.
+- Review score distribution.
+- Customer satisfaction by delivery status.
+- Product-category performance.
+- Category-level delivery and review trends.
 
-**Dashboard Features:**
-- 3 interactive report pages
-- 12 KPIs
-- 34 DAX measures
-- Interactive slicers and filters
-- Data storytelling and visual analysis
+### Dashboard Preview
+
+Add your original dashboard screenshots below:
+
+| Executive Overview | Delivery Performance |
+|---|---|
+| `Dashboard_Screenshots/Executive_Overview.png` | `Dashboard_Screenshots/Delivery_Performance.png` |
+
+| Customer Experience & Product Performance |
+|---|
+| `Dashboard_Screenshots/Customer_Experience.png` |
+
+**Interactive Dashboard:** [Add your Power BI report link here]
+
+---
 
 ## Tools & Technologies
 
-| Tool | Purpose |
+| Category | Tools |
 |---|---|
-| Python | Data processing and exploratory analysis |
-| Pandas & NumPy | Data manipulation and preparation |
-| SQL | Data querying and analytical analysis |
-| SQLite | Database management |
-| Power BI | Interactive dashboards and visualization |
-| Power Query | Data transformation |
-| DAX | KPI calculations and analytical measures |
+| Programming | Python |
+| Data Analysis | Pandas, NumPy, Matplotlib |
+| Database | SQL, SQLite |
+| Data Visualization | Microsoft Power BI |
+| Data Transformation | Power Query |
+| Data Modeling & Calculations | DAX |
+| Development Environment | Jupyter Notebook |
+
+---
 
 ## Project Structure
 
@@ -80,53 +113,66 @@ Explores customer review patterns, product category performance, and the relatio
 olist-ecommerce-delivery-customer-experience/
 │
 ├── README.md
+│
 ├── PowerBI/
 │   └── Olist_Analytics.pbix
-├── SQL/
-│   └── analysis_queries.sql
-├── Python/
-│   └── data_analysis.ipynb
-├── Dashboard_Screenshots/
-│   ├── executive_overview.png
-│   ├── delivery_performance.png
-│   └── customer_experience.png
-└── Data/
-    └── README.md
+│
+├── Notebook/
+│   └── Olist_Analysis.ipynb
+│
+├── Documentation/
+│   └── Project_Documentation.pdf
+│
+└── Dashboard_Screenshots/
+    ├── Executive_Overview.png
+    ├── Delivery_Performance.png
+    └── Customer_Experience.png
 ```
 
-## Dataset
-
-**Source:** Olist Brazilian E-Commerce Public Dataset — Kaggle.
-
-The dataset contains anonymized e-commerce information, including orders, customers, products, sellers, payments, and customer reviews.
-
-The analysis uses multiple related tables to examine delivery operations and customer experience.
+---
 
 ## Methodology
 
-1. **Data Preparation:** Loaded, cleaned, and prepared the dataset using Python and Power Query.
-2. **Data Modeling:** Organized related datasets to support integrated analysis.
-3. **SQL Analysis:** Used SQL queries to investigate delivery performance, regional trends, and customer reviews.
-4. **DAX Development:** Created measures and KPIs for interactive reporting.
-5. **Data Visualization:** Developed a three-page Power BI dashboard to communicate findings and support data-driven insights.
+The project followed an end-to-end analytical workflow:
+
+1. **Data Understanding:** Explored the Olist dataset and its relational structure.
+2. **Data Preparation:** Processed and prepared the relevant datasets for analysis.
+3. **Exploratory Data Analysis:** Investigated delivery patterns, customer reviews, regional trends, and product performance using Python.
+4. **SQL Analysis:** Used SQL to query and analyze the prepared e-commerce data.
+5. **Data Modeling:** Built a relational data model in Power BI.
+6. **DAX Development:** Created measures and KPIs to evaluate operational and customer experience metrics.
+7. **Dashboard Development:** Designed an interactive, three-page dashboard to communicate the findings.
+
+---
+
+## Dataset
+
+**Olist Brazilian E-Commerce Public Dataset**
+
+The dataset contains anonymized information about Brazilian e-commerce orders, customers, payments, products, sellers, and reviews.
+
+Source: [Olist Brazilian E-Commerce Dataset – Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+---
 
 ## Project Deliverables
 
-- Python-based data analysis.
-- SQL analytical queries.
-- Power BI dashboard (`.pbix`).
-- Interactive dashboard published through Power BI Service.
-- Dashboard screenshots and documented findings.
+- Interactive Power BI dashboard (`.pbix`).
+- Python analysis notebook (`.ipynb`).
+- Project documentation (`.pdf`).
+- Dashboard screenshots.
+
+---
 
 ## Author
 
 **Manar Alharbi**
 
-Computer Science Graduate | Artificial Intelligence
+Computer Science Graduate | Data Analytics & Artificial Intelligence
 
 - GitHub: [ManarCSAlharbi](https://github.com/ManarCSAlharbi)
 - Portfolio: [Personal Portfolio](https://csstudentkaum.github.io/Manar-Alharbi-Portfolio/)
 
 ---
 
-*This project was developed for data analytics and business insight exploration using a publicly available e-commerce dataset.*
+*This project was developed as a practical demonstration of data analytics, SQL querying, data visualization, and business insight generation.*
