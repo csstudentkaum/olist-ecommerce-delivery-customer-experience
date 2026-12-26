@@ -1,3 +1,6 @@
+![E-Commerce Analytics Dashboard Showcase](ecommerce-analytics-dashboard-showcase.png)
+
+
 # E-Commerce Delivery & Customer Experience Analysis
 
 An end-to-end data analytics project analyzing e-commerce delivery performance, customer satisfaction, and product trends using the **Olist Brazilian E-Commerce Public Dataset**.
